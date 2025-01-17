@@ -59,4 +59,22 @@ and link against the `geometry` or `opengl_tools` targets
 
 `target_link_libraries(my_target PUBLIC geometry)`
 
+Using the meshgen executable
+============================
 
+After making geometry-mesher, you will have the `build/meshgen` executable. The intent of this code is to mesh the
+union of "capsule" geometric primitives that are specified at runtime via a binary input file that provides the
+endpoints and radii of each capsule. This allows one to define a relatively large class of structures, including
+truss lattices like the octet truss, Isotruss, etc., as well as structures formed by depositing continuous 
+filaments, including common additive manufacturing proceeses like fused deposition modeling (FDM) and direct ink
+writing (DIW). This executable produces a tetrahedral mesh, and can output it, or its boundary (e.g., for visualization)
+in several differerent file formats, including VTK, VTU, GMSH, and STL.
+
+For additional details, call `build/meshgen --help`.
+
+An example invocation is:
+
+`build/meshgen -i data/icosahedron_capsules.bin -o icosahedron.stl --cellsize 0.1`
+
+which meshes capsules laid along the edges of a regular icosahedron and writes a binary STL file with about 77k facets.
+This process takes somewhere between a quarter and half a second.
