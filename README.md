@@ -13,7 +13,7 @@ Note: this library is expected to change rapidly, so do not expect any form of A
 Requirements
 ========
 
-- A C++17 compatible compiler
+- A C++17 compatible compiler (on LC, call `module load gcc/12.1.1`)
 - If enabling the OpenGL tools, install OpenGL first (run `sudo apt-get install xorg-dev libglu1-mesa-dev` on ubuntu)
 
 Building the library and its dependencies
