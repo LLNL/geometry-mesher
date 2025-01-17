@@ -70,6 +70,10 @@ filaments, including common additive manufacturing proceeses like fused depositi
 writing (DIW). This executable produces a tetrahedral mesh, and can output it, or its boundary (e.g., for visualization)
 in several differerent file formats, including VTK, VTU, GMSH, and STL.
 
+The binary input file consists of eight single-precision floating-point numbers per capsule; in order, these are
+x1, y1, z1, x2, y2, z2, r1, and r2, where x, y, and z are coordinates in three-dimensional space, r is a radius, and
+the trailing numeral represents the endpoint index of the capsule.
+
 For additional details, call `build/meshgen --help`.
 
 An example invocation is:
