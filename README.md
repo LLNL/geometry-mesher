@@ -29,13 +29,13 @@ Building the library and its dependencies
 
 with no OpenGL stuff enabled
   
-`cd path/to/geometry-mesher && cmake . -Bbuild -DCMAKE_BUILD_TYPE=Release`
+`cd path/to/geometry-mesher && cmake . -Bbuild -DCMAKE_BUILD_TYPE=Release -DBUILD_TESTS=True`
 
 OR
 
 with OpenGL and OpenGL examples enabled
   
-`cd path/to/geometry-mesher && cmake . -Bbuild -DCMAKE_BUILD_TYPE=Release -DENABLE_OPENGL=True -DBUILD_EXAMPLES=True`
+`cd path/to/geometry-mesher && cmake . -Bbuild -DCMAKE_BUILD_TYPE=Release -DENABLE_OPENGL=True -DBUILD_TESTS=True -DBUILD_EXAMPLES=True`
 
 Note: 
 - the first configure w/ OpenGL takes a moment to fetch and build all of its dependencies
