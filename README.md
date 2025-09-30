@@ -8,7 +8,9 @@ A small collection of various geometry tools:
   - Marching Triangles / Tetrahedra
   - Naive Isosurface stuffing (https://people.eecs.berkeley.edu/~jrs/papers/stuffing.pdf)
 
-Note: this library is expected to change rapidly, so do not expect any form of API stability.
+Note: this library may change rapidly, so do not expect any form of API stability.
+
+LLNL-CODE-2004362
 
 Requirements
 ========
